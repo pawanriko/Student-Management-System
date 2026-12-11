@@ -1,15 +1,36 @@
-# 🎓 Student Management System (C++)
+<h1 align="center">🎓 Student Management System (C++)</h1>
 
-[![Live demo](https://img.shields.io/badge/live-pawanriko.github.io-2ea44f)](https://pawanriko.github.io/Student-Management-System/)
-![Top language](https://img.shields.io/github/languages/top/pawanriko/Student-Management-System)
-![Stars](https://img.shields.io/github/stars/pawanriko/Student-Management-System?style=social)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p align="center"><b>C++ console app + a pretty web face</b> — same records, same rules, same students.txt file.</p>
+
+<p align="center">
+  <a href="https://pawanriko.github.io/Student-Management-System/"><img src="https://img.shields.io/badge/Live%20Demo-00599C?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"></a>
+</p>
+
+<img src="screenshots/live.jpg" alt="Student Management System web UI — stats cards, students table and add-student form" width="100%" />
 
 [![My Skills](https://skillicons.dev/icons?i=cpp,html,css,js,git,github)](https://skillicons.dev)
 
 A robust console-based Student Management System built using C++. This project allows users to manage student records efficiently through a simple menu-driven interface while demonstrating core programming concepts such as Object-Oriented Programming, File Handling, Data Validation, and CRUD Operations.
 
-**Live (web version):** [pawanriko.github.io/Student-Management-System/](https://pawanriko.github.io/Student-Management-System/)
+## Try it live
+
+<table>
+  <tr>
+    <td valign="top">
+
+**🌐 Live (web version):** [pawanriko.github.io/Student-Management-System/](https://pawanriko.github.io/Student-Management-System/) — search, add, edit and delete students right in the browser; import/export works with the same `.txt` records as the console app.
+
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/qr-live.png" alt="QR code to open the Student Management System live demo" width="150" /><br/>
+      <sub><b>Scan to open<br/>on your phone</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## How it works
 
