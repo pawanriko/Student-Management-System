@@ -42,25 +42,6 @@ A robust console-based Student Management System built using C++. This project a
 
 ## How it works
 
-```mermaid
-flowchart TD
-    Start([Start]) --> Load[Load records from students.txt]
-    Load --> Menu[Show menu]
-    Menu --> Choice{Choose}
-    Choice -->|1 Add| Add[Validate input → append record]
-    Choice -->|2 Search| Search[Find by ID]
-    Choice -->|3 Update| Update[Edit record]
-    Choice -->|4 Delete| Delete[Remove record]
-    Choice -->|5 View| View[List all records]
-    Choice -->|6 Exit| Save[Save to students.txt]
-    Add --> SaveFile[Save to students.txt]
-    Update --> SaveFile
-    Delete --> SaveFile
-    SaveFile --> Menu
-    Search --> Menu
-    View --> Menu
-    Save --> End([Exit])
-```
 ---
 
 <p align="center">
