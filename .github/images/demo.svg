@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="Animated Student Management System phone demo">
+  <rect width="900" height="540" fill="#EEF2FF"/>
+  <circle cx="120" cy="90" r="80" fill="#4338CA" opacity="0.14">
+    <animate attributeName="cx" values="120;160;120" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="830" cy="470" r="100" fill="#2563EB" opacity="0.16">
+    <animate attributeName="cy" values="470;420;470" dur="8s" repeatCount="indefinite"/>
+  </circle>
+
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.25;0.31;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+      <text x="36" y="190" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#1E3A8A">1 · Add + validate</text>
+      <text x="36" y="236" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#4338CA">No duplicates, no empty names</text>
+      <text x="36" y="270" font-family="Arial, sans-serif" font-size="19" fill="#4A5670">Age 1-120, numbers checked.</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.25;0.31;1" dur="12s" begin="3s" repeatCount="indefinite"/>
+      <text x="36" y="190" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#1E3A8A">2 · Search</text>
+      <text x="36" y="236" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#2563EB">Find by ID in one step</text>
+      <text x="36" y="270" font-family="Arial, sans-serif" font-size="19" fill="#4A5670">Malformed rows skipped safely.</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.25;0.31;1" dur="12s" begin="6s" repeatCount="indefinite"/>
+      <text x="36" y="190" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#1E3A8A">3 · Update + delete</text>
+      <text x="36" y="236" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#F59E0B">Records stay correct</text>
+      <text x="36" y="270" font-family="Arial, sans-serif" font-size="19" fill="#4A5670">Edit or remove, file updates.</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.25;0.31;1" dur="12s" begin="9s" repeatCount="indefinite"/>
+      <text x="36" y="190" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#1E3A8A">4 · Web face</text>
+      <text x="36" y="236" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#4338CA">Same file, pretty page</text>
+      <text x="36" y="270" font-family="Arial, sans-serif" font-size="19" fill="#4A5670">Import/export with the console app.</text>
+    </g>
+  <rect x="440" y="30" width="300" height="480" rx="38" fill="#FFFFFF" stroke="#141414" stroke-width="7"/>
+  <rect x="545" y="30" width="90" height="22" rx="10" fill="#141414"/>
+  <g clip-path="url(#phoneClip)"><defs><clipPath id="phoneClip"><rect x="452" y="42" width="276" height="456" rx="30"/></clipPath></defs>
+
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.25;0.31;1" dur="12s" begin="0s" repeatCount="indefinite"/>
+      <text x="590" y="104" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="22" font-weight="900" fill="#141414">Add Student</text>
+      <rect x="510" y="140" width="160" height="190" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+      <rect x="528" y="162" width="124" height="14" rx="7" fill="#141414"/>
+      <rect x="528" y="190" width="124" height="11" rx="5" fill="#C9C9C9"/>
+      <rect x="528" y="212" width="96" height="11" rx="5" fill="#C9C9C9"/>
+      <rect x="528" y="234" width="110" height="11" rx="5" fill="#C9C9C9"/>
+      <rect x="528" y="268" width="124" height="18" rx="9" fill="#EEEEEE" stroke="#141414" stroke-width="3"/>
+      <rect x="528" y="268" width="92" height="18" rx="9" fill="#4338CA"/>
+      <circle cx="656" cy="160" r="15" fill="#4338CA" stroke="#141414" stroke-width="3"/>
+      <path d="M649 160 l5 5 l9 -10" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+      <text x="590" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#444444">101, John Doe, 20</text>
+      <text x="590" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#444444">Saved to students.txt</text>
+      <rect x="492" y="420" width="196" height="52" rx="26" fill="#4338CA" stroke="#141414" stroke-width="5"/>
+      <text x="590" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">Add student</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.25;0.31;1" dur="12s" begin="3s" repeatCount="indefinite"/>
+      <text x="590" y="104" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="22" font-weight="900" fill="#141414">Search</text>
+      <rect x="486" y="150" width="208" height="40" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+      <circle cx="510" cy="170" r="11" fill="#2563EB" stroke="#141414" stroke-width="3"/>
+      <rect x="534" y="164" width="120" height="12" rx="6" fill="#141414"/>
+      <rect x="486" y="206" width="208" height="40" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+      <circle cx="510" cy="226" r="11" fill="#2563EB" stroke="#141414" stroke-width="3"/>
+      <rect x="534" y="220" width="120" height="12" rx="6" fill="#141414"/>
+      <rect x="486" y="262" width="208" height="40" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+      <circle cx="510" cy="282" r="11" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+      <rect x="534" y="276" width="120" height="12" rx="6" fill="#141414"/>
+      <text x="590" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#444444">Search ID: 103</text>
+      <text x="590" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#444444">Rahul Sharma found</text>
+      <rect x="492" y="420" width="196" height="52" rx="26" fill="#2563EB" stroke="#141414" stroke-width="5"/>
+      <text x="590" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">Search by ID</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.25;0.31;1" dur="12s" begin="6s" repeatCount="indefinite"/>
+      <text x="590" y="104" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="22" font-weight="900" fill="#141414">Records</text>
+      <rect x="486" y="150" width="208" height="40" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+      <circle cx="510" cy="170" r="11" fill="#F59E0B" stroke="#141414" stroke-width="3"/>
+      <rect x="534" y="164" width="120" height="12" rx="6" fill="#141414"/>
+      <rect x="486" y="206" width="208" height="40" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+      <circle cx="510" cy="226" r="11" fill="#F59E0B" stroke="#141414" stroke-width="3"/>
+      <rect x="534" y="220" width="120" height="12" rx="6" fill="#141414"/>
+      <rect x="486" y="262" width="208" height="40" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="4"/>
+      <circle cx="510" cy="282" r="11" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+      <rect x="534" y="276" width="120" height="12" rx="6" fill="#141414"/>
+      <text x="590" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#444444">Update a record</text>
+      <text x="590" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#444444">Delete a record</text>
+      <rect x="492" y="420" width="196" height="52" rx="26" fill="#F59E0B" stroke="#141414" stroke-width="5"/>
+      <text x="590" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#141414">Edit record</text>
+    </g>
+
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.25;0.31;1" dur="12s" begin="9s" repeatCount="indefinite"/>
+      <text x="590" y="104" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="22" font-weight="900" fill="#141414">Web UI</text>
+      <path d="M496 322 V152 M496 322 H694" fill="none" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+      <path d="M506 292 L566 252 L620 272 L684 196" fill="none" stroke="#4338CA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="506" cy="292" r="8" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+      <circle cx="566" cy="252" r="8" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+      <circle cx="620" cy="272" r="8" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+      <circle cx="684" cy="196" r="9" fill="#4338CA" stroke="#141414" stroke-width="3"/>
+      <text x="590" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#444444">Web UI live</text>
+      <text x="590" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#444444">Same .txt records</text>
+      <rect x="492" y="420" width="196" height="52" rx="26" fill="#4338CA" stroke="#141414" stroke-width="5"/>
+      <text x="590" y="454" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">Open web UI</text>
+    </g>
+  </g>
+</svg>
