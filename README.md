@@ -10,6 +10,14 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="MIT License"></a>
 </p>
 
+<p align="center">
+  <img src=".github/images/animated-header.svg" alt="Student Management System animated banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src=".github/images/typing.svg" alt="Student Management System rotating taglines" width="620" />
+</p>
+
 <img src="screenshots/live.jpg" alt="Student Management System web UI — stats cards, students table and add-student form" width="100%" />
 
 [![My Skills](https://skillicons.dev/icons?i=cpp,html,css,js,git,github)](https://skillicons.dev)
@@ -54,6 +62,14 @@ flowchart TD
     Save --> End([Exit])
 ```
 ---
+
+<p align="center">
+  <img src=".github/images/workflow.svg" alt="Student Management System animated workflow diagram" width="100%" />
+</p>
+
+<p align="center">
+  <img src=".github/images/demo.svg" alt="Student Management System animated product demo" width="720" />
+</p>
 
 ## 🚀 Features
 
